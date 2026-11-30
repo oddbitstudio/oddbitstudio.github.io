@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oddbit</title>
+  <meta name="description" content="Oddbit makes small, useful apps that respect your privacy.">
+  <link rel="icon" href="pootracker/icon.png">
+  <style>
+    :root { --bg: #0E0F10; --ink: #ECEDEE; --muted: #9BA1A6; --line: #26292B; --accent: #80D8AD; color-scheme: dark light; }
+    @media (prefers-color-scheme: light) { :root { --bg: #FAFAF9; --ink: #111315; --muted: #5F666B; --line: #E4E6E8; --accent: #276B52; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    main { max-width: 640px; margin: 0 auto; padding: 72px 20px; }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.01em; }
+    h1 span { color: var(--accent); }
+    p { color: var(--muted); margin: 0 0 16px; }
+    h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 56px 0 12px; }
+    a { color: var(--ink); }
+    .app { display: flex; gap: 16px; align-items: center; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; }
+    .app img { width: 56px; height: 56px; border-radius: 13px; }
+    .app strong { display: block; }
+    .app small { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 56px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>oddbit<span>_</span></h1>
+  <p>Small, odd, useful apps. Each one starts with a need of our own, and none of them track you.</p>
+  <h2>Apps</h2>
+  <a class="app" href="pootracker/">
+    <img src="pootracker/icon.png" alt="">
+    <span><strong>Poo Tracker</strong><small>A private bowel movement log for iPhone</small></span>
+  </a>
+  <footer>Say hi: <a href="mailto:hey.oddbit@gmail.com">hey.oddbit@gmail.com</a></footer>
+</main>
+</body>
+</html>
