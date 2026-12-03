@@ -12,6 +12,9 @@ p, li { color: var(--muted); }
 a { color: var(--primary); }
 .lead { font-size: 19px; color: var(--ink); }
 .card { background: var(--soft); border-radius: 16px; padding: 18px 20px; margin: 24px 0; }
+.store { margin: 28px 0; }
+.store a { display: inline-block; line-height: 0; }
+.store img { height: 50px; width: auto; }
 .card p { color: var(--ink); margin: 0; }
 footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 footer a { margin-right: 16px; }
